@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Receive Money</title>
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background-color: green;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .receive-container {
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        width: 400px;
+      }
+
+      .receive-container h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #004d00;
+      }
+
+      .form-group {
+        margin-bottom: 18px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .form-group input,
+      .form-group textarea {
+        width: 100%;
+        padding: 10px;
+        font-size: 15px;
+        border: 1.8px solid #ccc;
+        border-radius: 8px;
+        transition: border-color 0.3s;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus {
+        border-color: #006600;
+        outline: none;
+      }
+
+      .submit-btn {
+        width: 100%;
+        padding: 12px;
+        background-color: #007b33;
+        color: #fff;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      .submit-btn:hover {
+        background-color: #00994d;
+      }
+
+      .success-msg {
+        text-align: center;
+        margin-top: 15px;
+        color: green;
+        font-weight: bold;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="receive-container">
+      <h2>Receive Money</h2>
+      <form>
+        <div class="form-group">
+          <label for="senderName">Sender Name</label>
+          <input
+            type="text"
+            id="senderName"
+            placeholder="Enter sender name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="senderAcc">Sender Account Number</label>
+          <input
+            type="text"
+            id="senderAcc"
+            placeholder="Sender account number"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="receiverAcc">Your Account Number</label>
+          <input
+            type="text"
+            id="receiverAcc"
+            placeholder="Receiver account number"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="amount">Amount (₹)</label>
+          <input
+            type="number"
+            id="amount"
+            placeholder="Enter amount"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="note">Note (Optional)</label>
+          <textarea
+            id="note"
+            rows="2"
+            placeholder="E.g. Gift, Loan return..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Receive Payment</button>
+
+        <div class="success-msg">Money Received Successfully!</div>
+      </form>
+    </div>
+  </body>
+</html>

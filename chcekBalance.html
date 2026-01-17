@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Check Balance</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: dodgerblue;
+    }
+
+    .balance-container {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      width: 400px;
+    }
+
+    .balance-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #004E64;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      font-size: 15px;
+      border: 1.8px solid #ccc;
+      border-radius: 8px;
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus {
+      border-color: #004E64;
+      outline: none;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #004E64;
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .submit-btn:hover {
+      background-color: #007b9f;
+    }
+
+    .balance-display {
+      margin-top: 20px;
+      background-color: #f3f8f9;
+      padding: 15px;
+      border: 1px solid #cce0e3;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #004E64;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="balance-container">
+    <h2>Check Balance</h2>
+    <form>
+      <div class="form-group">
+        <label for="holderName">Account Holder Name</label>
+        <input type="text" id="holderName" placeholder="Enter name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="accountNumber">Account Number</label>
+        <input type="text" id="accountNumber" placeholder="Enter account number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pin">PIN</label>
+        <input type="password" id="pin" placeholder="Enter PIN" required>
+      </div>
+
+      <button type="submit" class="submit-btn">Check Balance</button>
+    </form>
+
+    <div class="balance-display">
+      Current Balance: ₹0.00
+    </div>
+  </div>
+
+</body>
+</html>

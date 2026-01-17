@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Information</title>
+    <link rel="stylesheet" href="indx2.css"></link>
+</head>
+<body>
+    <div id="all">
+       <div id="one"> 
+
+        <form class="form1">
+        <h1 class="text">Register </h1>
+        <p class="text">it's Free and Only takes a minutes</p>
+
+        <!-- <label for="name">First Name </label> -->
+        <!-- <input type="Name" id="name"> -->
+        <label for="lastname">Mobile Number</label>
+        <input type="number" id="lastname" placeholder="Enter 10 digits Mobile No...">
+        <!-- <label for="text">Account Number:</label> -->
+        <!-- <input type="text" id="text"> -->
+        <label for="password">Pin Number </label>
+        <input type="number" id="password" placeholder="set pin 4-6 digits">
+        <label for="Conform">Conform Pin Number</label>
+        <input type="number" id="Conform" placeholder="Enter same pin to conform...">
+        <button id="btn">Submit</button>
+      </form>
+      <p id="text"> By clicking the submit button you agree to our <a href="#"> Terms and Conditions</a> and <a href="##"> Policy privacy!</a></p>
+    <p class="no"> Already have an account?
+         <a href="###" id="open"> login here...!</a>
+        </p>  
+      </div>
+    </div>
+         
+
+   <script>
+         window.addEventListener('DOMContentLoaded', function() {
+           let btn =document.getElementById("btn");
+           btn.addEventListener('click', function(event){
+            event.preventDefault();
+            console.log(btn);
+
+            let mob=document.getElementById("lastname").value;
+            let pin =document.getElementById("password").value;
+            let conformPin= document.getElementById("Conform").value;
+
+            if(mob ==='' || mob.length !== 10){
+              alert("enter your 10 digits mobile Number");
+              return;
+            }
+
+            if(pin==='' || pin.length < 4 || pin.length >6){
+              alert("Enter a valid PIN (4 to 6 digits).");
+          return;
+            }
+
+            if(pin !==conformPin){
+              alert("Pin do not Match");
+            }
+
+            let objdata={
+              mob:mob,
+              pin:pin
+            }
+            let webdata=JSON.stringify(objdata);
+             localStorage.setItem("pin",webdata);
+             alert("Data stored in the local storage")
+            window.location.href="/index1.html";
+
+           });
+          });
+      
+
+        
+      let Open =document.getElementById("open");
+      Open.addEventListener('click', function(event){
+      event.preventDefault();
+      location.href="/index1.html";
+  }
+  )
+
+      
+   </script>
+
+
+</body>
+</html>

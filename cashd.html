@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cash Deposit</title>
+  <link rel="stylesheet" href="/cashd1.css"></link>
+</head>
+<body>
+
+  <div class="deposit-container">
+    <h2>Cash Deposit</h2>
+    <form>
+      <div class="form-group">
+        <label for="holderName">Account Holder Name</label>
+        <input type="text" id="holderName" placeholder="Enter name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="accountNumber">Account Number</label>
+        <input type="text" id="accountNumber" placeholder="Enter account number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pin">PIN</label>
+        <input type="password" id="pin" placeholder="Enter PIN" required>
+      </div>
+
+      <div class="form-group">
+        <label for="amount">Deposit Amount</label>
+        <input type="number" id="amount" placeholder="Enter amount" required>
+      </div>
+
+      <button type="submit" id="checkBtn"   class="submit-btn"> Verify details</button>
+      
+      <div class="balance-section">
+        <h4>Balance Information</h4>
+        <div id="infoBox">
+          <span>Previous Balance:</span>
+          <span id="prevBalance">₹0.00</span>
+        </div>
+        <div id="infoBox">
+          <span>New Balance:</span>
+          <span id="newBalance">₹0.00</span>
+        </div>
+      </div>
+      <button type="submit" id="btn" class="submit-btn">Deposit Cash</button>
+    </form>
+  </div>
+   <script src="cashJS.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+  body{
+    /* background-color: radial-gradient(circle, #F9F6EE 20%, #A68A64 60%, #002B5B 100%); */
+    background-image: url(logo.jpg.png);
+  background-size: contain;
+  
+ 
+    display:flex;
+    justify-content: center;
+   height: 95vh;
+   
+   margin-top: 100px;
+  
+  /* background-color: radial-gradient(circle, #F9F6EE 20%, #A68A64 60%, #002B5B 100%); */
+}
+a{
+  color: white;
+  text-decoration: none;
+}
+
+
+form{
+    margin-right: 25px;
+    
+}
+#one{
+    
+    margin-top: 20px;
+   /* margin-right: 100px; */
+    color: white;
+    width: 320px;
+    padding: 25px 30px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    background-color: #002B5B;
+
+}
+  .text{
+    text-align: center;
+    color: #333;
+    color: white;
+}
+  .form1 label {
+    font-size: 14px;
+    margin-top: 10px;
+    display: block;
+    color: #333;
+    color: white;
+     font-size: 22px;
+  }
+  .form1 input{
+    margin-top: 2px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid  #ccc;
+  }
+  .form1 button{
+     width: 107%;
+     padding: 14px;
+     background-color: #38c5a0;
+     border: none;
+     border-radius: 5px;
+     color: white;
+     cursor: pointer;
+     margin-top: 10px;
+  }
+  .no{
+   
+    color: white;
+  }
+  #open{
+   color: blue;
+   text-decoration: none;
+   font-size: 20px;
+  }

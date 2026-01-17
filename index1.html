@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Korko DBank | Secure Banking</title>
+
+<link rel="stylesheet" href="indx.css">
+
+<style>
+/* ===== Inline Premium Enhancements ===== */
+*{
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+button{
+  cursor:pointer;
+  transition:all .3s ease;
+}
+
+button:hover{
+  transform:scale(1.05);
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+input:focus{
+  outline:none;
+  box-shadow:0 0 8px rgba(0,123,255,.6);
+}
+
+.glass{
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.15);
+  box-shadow: 0 10px 40px rgba(0,0,0,.3);
+}
+
+.fade-in{
+  animation:fadeIn .8s ease-in-out;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.shake{
+  animation:shake .4s;
+}
+@keyframes shake{
+  0%,100%{transform:translateX(0)}
+  25%{transform:translateX(-5px)}
+  75%{transform:translateX(5px)}
+}
+</style>
+</head>
+
+<body>
+  <div id="toast">Feature coming soon</div>
+
+
+<!-- ===== Header Section ===== -->
+<div id="header1" class="fade-in">
+  <div id="h2">
+    <img id="logo1" src="/logo.jpg.png" alt="Bank Logo">
+
+    <li class="li1"><a class="a1" href="#">Accounts</a></li>
+    <li class="li1"><a class="a1" href="#">Personal</a></li>
+    <li class="li1"><a class="a1" href="#">Business</a></li>
+    <li class="li1"><a class="a1" href="#">Loans</a></li>
+    <li class="li1"><a class="a1" href="#">Insurance</a></li>
+    <li class="li1"><a class="a1" href="#">Offers</a></li>
+
+    <div id="bx1">
+      <img width="45" src="https://img.icons8.com/external-filled-outline-design-circle/64/external-Help-Center-customer-service-filled-outline-design-circle.png">
+      <h5 id="m1">Help</h5>
+    </div>
+
+    <div id="bx2">
+      <img width="35" src="https://img.icons8.com/fluency/48/location--v1.png">
+      <h5 id="m2">Locate</h5>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Search Bar ===== -->
+<div id="header2">
+  <h2>Welcome to Korko DBank</h2>
+  <div id="ol">
+    <img id="sd" width="35" src="https://img.icons8.com/ios/50/search--v1.png">
+    <input type="text" id="s1" placeholder="Search banking services...">
+  </div>
+  <button id="bx11" >Login</button>
+</div>
+
+<!-- ===== Hero Text ===== -->
+<div id="cx" class="fade-in">
+  <p id="kl">"Where your money feels safe, just like home"</p>
+  <p id="glb">Secure Online Banking</p>
+</div>
+
+<!-- ===== Login Card ===== -->
+<div id="covwe">
+  <div id="firstlog" class="glass fade-in">
+
+    <h3 id="b1">Login to Korko DBank</h3>
+
+    <input type="number" id="number" class="nom1" placeholder="Mobile Number">
+    <input type="password" id="password" class="nom1" placeholder="PIN">
+
+    <label style="margin-left:20px;color:black;">
+      <input type="checkbox" id="remember"> Remember me
+    </label>
+
+    <button class="nom1" id="Login">Log In</button>
+
+    <p id="px1">
+      <a id="sd1" href="#">Forgot ID / PIN?</a>
+    </p>
+
+    <button class="nom1" id="Open">Register New Account</button>
+  </div>
+</div>
+
+<script>
+/* ===== Enhanced Login Logic ===== */
+document.addEventListener("DOMContentLoaded",()=>{
+
+  const loginBtn = document.getElementById("Login");
+  const card = document.getElementById("firstlog");
+
+  loginBtn.addEventListener("click",(e)=>{
+    e.preventDefault();
+
+    const mob = number.value.trim();
+    const pin = password.value.trim();
+    const remember = document.getElementById("remember").checked;
+
+    if(!mob || !pin){
+      card.classList.add("shake");
+      setTimeout(()=>card.classList.remove("shake"),400);
+      alert("Please fill all fields");
+      return;
+    }
+
+    const data = localStorage.getItem("pin");
+    if(!data){
+      alert("No account found. Please register first.");
+      return;
+    }
+
+    const {mob:dbMob,pin:dbPin} = JSON.parse(data);
+
+    if(mob===dbMob && pin===dbPin){
+      alert("Login Successful!\nWelcome to Korko DBank");
+      location.href="/main.html";
+    }else{
+      card.classList.add("shake");
+      setTimeout(()=>card.classList.remove("shake"),400);
+      alert("Invalid Mobile or PIN");
+    }
+  });
+
+  document.getElementById("Open").onclick=()=>{
+    location.href="/index2.html";
+  };
+
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const headerLoginBtn = document.getElementById("bx11");
+  const loginSection = document.getElementById("covwe");
+  const mobileInput = document.getElementById("number");
+
+  headerLoginBtn.addEventListener("click", () => {
+    // Smooth scroll to login section
+    loginSection.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+
+    // Delay focus slightly for smooth UX
+    setTimeout(() => {
+      mobileInput.focus();
+      mobileInput.classList.add("focus-glow");
+    }, 600);
+
+    // Remove glow after a moment
+    setTimeout(() => {
+      mobileInput.classList.remove("focus-glow");
+    }, 2000);
+  });
+
+});
+
+
+document.querySelectorAll(".a1").forEach(link => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+
+    alert(`"${link.innerText}" section will be available soon.`);
+
+    document.getElementById("covwe").scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+});
+ const toast = document.getElementById("toast");
+
+document.querySelectorAll(".a1").forEach(link => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    toast.textContent = `${link.innerText} is coming soon`;
+    toast.classList.add("show");
+
+    setTimeout(() => {
+      toast.classList.remove("show");
+    }, 2500);
+  });
+});
+document.querySelectorAll(".a1").forEach(link => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    alert("This section is under development. Coming soon in Korko DBank.");
+  });
+});
+</script>
+
+</body>
+</html>

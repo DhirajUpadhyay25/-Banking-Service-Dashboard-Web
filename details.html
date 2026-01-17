@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transaction Details</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color:blueviolet;
+      margin: 0;
+      padding: 0;
+    }
+
+    .dashboard {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 25px;
+    }
+
+    .account-details {
+      margin-bottom: 25px;
+      border: 1px solid #cce0ff;
+      padding: 20px;
+      border-radius: 8px;
+      background-color: #f0f6ff;
+    }
+
+    .account-details p {
+      margin: 8px 0;
+      font-size: 16px;
+      color: #333;
+    }
+
+    .transactions-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .transactions-table th,
+    .transactions-table td {
+      padding: 12px;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+
+    .transactions-table th {
+      background-color: #003366;
+      color: white;
+    }
+
+    .transactions-table tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    .transactions-table tr:hover {
+      background-color: #e6f2ff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="dashboard">
+    <h2>All Transactions Overview</h2>
+
+    <div class="account-details">
+      <p><strong>Account Holder Name:</strong> xyz</p>
+      <p><strong>Account Number:</strong></p>
+      <p><strong>PIN Number:</strong></p>
+      <p><strong>Current Balance:</strong> ₹</p>
+    </div>
+
+    <table class="transactions-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Transaction Type</th>
+          <th>Amount (₹)</th>
+          <th>Balance After</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nov-2025</td>
+          <td>Deposit</td>
+          <td>₹ </td>
+          <td>₹</td>
+        </tr>
+        <tr>
+          <td>Nov-2025</td>
+          <td>Withdrawal</td>
+          <td>₹</td>
+          <td>₹</td>
+        </tr>
+        <tr>
+          <td>Nov-2025</td>
+          <td>Received</td>
+          <td>₹</td>
+          <td>₹</td>
+        </tr>
+        <tr>
+          <td>Nov-2025</td>
+          <td>Sent</td>
+          <td>₹</td>
+          <td>₹</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>

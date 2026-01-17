@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Send Money</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f9ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .send-container {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      width: 420px;
+    }
+
+    .send-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #003366;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      font-size: 15px;
+      border: 1.8px solid #ccc;
+      border-radius: 8px;
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: #003366;
+      outline: none;
+    }
+
+    .send-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #003366;
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .send-btn:hover {
+      background-color: #0055a5;
+    }
+
+    .success-msg {
+      text-align: center;
+      margin-top: 15px;
+      color: green;
+      font-weight: bold;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="send-container">
+    <h2>Send Money</h2>
+    <form>
+      <div class="form-group">
+        <label for="senderName">Your Name</label>
+        <input type="text" id="senderName" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="senderAcc">Your Account Number</label>
+        <input type="text" id="senderAcc" placeholder="Sender account number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="receiverName">Receiver Name</label>
+        <input type="text" id="receiverName" placeholder="Enter receiver name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="receiverAcc">Receiver Account Number</label>
+        <input type="text" id="receiverAcc" placeholder="Receiver account number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="amount">Amount (₹)</label>
+        <input type="number" id="amount" placeholder="Enter amount to send" required>
+      </div>
+
+      <div class="form-group">
+        <label for="note">Note (Optional)</label>
+        <textarea id="note" rows="2" placeholder="E.g. Rent, Payment..."></textarea>
+      </div>
+
+      <button type="submit" class="send-btn">Send Money</button>
+
+      <div class="success-msg">Money Sent Successfully!</div>
+    </form>
+  </div>
+
+</body>
+</html>

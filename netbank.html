@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NetBanking Login</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f2f7ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .netbanking-container {
+      background: #fff;
+      padding: 30px 35px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+      width: 380px;
+    }
+
+    .netbanking-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #004080;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      font-size: 15px;
+      border: 1.8px solid #ccc;
+      border-radius: 8px;
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus {
+      border-color: #004080;
+      outline: none;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #004080;
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .login-btn:hover {
+      background-color: #0059b3;
+    }
+
+    .info-note {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 15px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="netbanking-container">
+    <h2>NetBanking Login</h2>
+    <form>
+      <div class="form-group">
+        <label for="custId">Customer ID / User ID</label>
+        <input type="text" id="custId" placeholder="Enter your ID" required>
+      </div>
+
+      <div class="form-group">
+        <label for="netPin">NetBanking PIN / Password</label>
+        <input type="password" id="netPin" placeholder="Enter PIN or password" required>
+      </div>
+
+      <button type="submit" class="login-btn">Login</button>
+      <p class="info-note">Use your secure credentials for login.</p>
+    </form>
+  </div>
+
+</body>
+</html>
